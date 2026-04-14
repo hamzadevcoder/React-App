@@ -1,0 +1,6 @@
+import{c as t,j as e,i as l}from"./index-nToiGWT8.js";import{K as s}from"./KPICard-BIlUPbCT.js";/**
+ * @license lucide-react v0.477.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const r=[["ellipse",{cx:"12",cy:"5",rx:"9",ry:"3",key:"msslwz"}],["path",{d:"M3 5V19A9 3 0 0 0 21 19V5",key:"1wlel7"}],["path",{d:"M3 12A9 3 0 0 0 21 12",key:"mv7ke4"}]],a=t("Database",r),c=()=>e.jsxs("div",{className:"space-y-6",children:[e.jsxs("div",{className:"bg-yellow-50 dark:bg-yellow-500/10 border border-yellow-200 dark:border-yellow-500/20 text-yellow-800 dark:text-yellow-500 p-4 rounded-xl flex items-start gap-3",children:[e.jsx(l,{className:"mt-0.5",size:20}),e.jsxs("div",{children:[e.jsx("h4",{className:"font-semibold text-sm mb-1",children:"Standard Output UI"}),e.jsx("p",{className:"text-sm",children:"This is a dynamic scope that doesn't have a specific UI category. It typically returns JSON data structured like the example response."})]})]}),e.jsxs("div",{className:"grid grid-cols-1 md:grid-cols-2 gap-4",children:[e.jsx(s,{title:"Data Entities Retrievable",value:"Limited",icon:a,color:"facebook-blue"}),e.jsx(s,{title:"API Rate Limit",value:"Standard",icon:a,color:"facebook-green"})]})]});export{c as default};
